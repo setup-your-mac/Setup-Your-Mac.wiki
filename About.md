@@ -2,23 +2,19 @@
 
 Let’s level-set with a few about slides …
 
-|[![Setup Your Mac with SYM-Helper: About (04:33); Music: Bensound.com/royalty-free-music (License code: SL9XDAB28DEXQSON)](https://github.com/user-attachments/assets/579be25e-fdd9-4480-bb42-4442dba014ae)](https://player.vimeo.com/video/898117682#t=1m18s&end=5m51s "Setup Your Mac with SYM-Helper: About (04:33); Music: Bensound.com/royalty-free-music (License code: SL9XDAB28DEXQSON)")|
+|[![Setup Your Mac with SYM-Helper: About (04:33); Music: Bensound.com/royalty-free-music (License code: SL9XDAB28DEXQSON)](assets/about/screenshots/setup-your-mac-about-video.png)](https://player.vimeo.com/video/898117682#t=1m18s&end=5m51s "Setup Your Mac with SYM-Helper: About (04:33); Music: Bensound.com/royalty-free-music (License code: SL9XDAB28DEXQSON)")|
 |---|
 |**Setup Your Mac with SYM-Helper: About** (04:33); Music: Bensound.com/royalty-free-music (License code: SL9XDAB28DEXQSON)|
 
-<details>
-<summary>
-
 ## swiftDialog
 
-</summary>
 
 Bart Reardon has provided the Mac Admin community [swiftDialog](https://github.com/swiftDialog/swiftDialog/wiki), an open-source utility written in SwiftUI — which requires macOS Monterey 12, or later — that displays a popup dialog which can include content-rich messages for your end-users.
 
 ```
 dialog --icon /Library/Application\ Support/Dialog/Dialog.app --title "About swiftDialog" --message "**An open source admin utility app for macOS 12+**  \n\nWritten in SwiftUI, swiftDialog displays the content to your users in a modern UI with support for markdown, images, videos and much more …  \n\n\![Sun](https://pngimg.com/uploads/sun/sun_PNG13449.png)\![Moon](https://cdn-icons-png.flaticon.com/256/4445/4445942.png)" --height 500 --infotext
 ```
-![Screenshot 2025-05-25 at 6 08 14 AM](https://github.com/user-attachments/assets/9227eaff-a81f-46bd-a66e-45d3ae271323)
+![Screenshot 2025-05-25 at 6 08 14 AM](assets/about/screenshots/swiftdialog-example-screenshot.png)
 
 While Bart is fond of saying that swfitDialog itself has “[no brains](https://youtu.be/OcMB_9w3Q5Q?si=mvvGRXv0p1DrxX0l&t=221),” swiftDialog can return various values from user input, on which your script can act and continue processing.
 
@@ -40,14 +36,9 @@ dialog --help title
         Default Title is "An Important Message"
         Use keyword "none" to disable the title area entirely
 ```
-</details>
-
-<details>
-<summary>
 
 ## Setup Your Mac
 
-</summary>
 
 Setup Your Mac is a [3,000 plus line Bash script](https://github.com/setup-your-mac/Setup-Your-Mac/blob/main/Setup-Your-Mac-via-Dialog.bash) which was originally inspired by [Adam’s code](https://github.com/acodega/dialog-scripts/blob/main/MDMAppsDeploy.sh) and then [James’ code](https://github.com/smithjw/swiftEnrolment), on which it still relies.
 
@@ -62,7 +53,6 @@ Users are presented with an estimated duration of the entire process — based o
 |Setup Your Mac (1.14.0) screencast (01:51; no audio; edited for time)|
 
 
-<details>
 <summary>
 
 ### Test-drive
@@ -75,18 +65,12 @@ If you'd like to immediately test-drive SYM, the following one-liner will downlo
 timestamp=$( date '+%Y-%m-%d-%H%M%S' ) ; curl -o ~/Downloads/Setup-Your-Mac-via-Dialog-$timestamp.bash https://raw.githubusercontent.com/setup-your-mac/Setup-Your-Mac/main/Setup-Your-Mac-via-Dialog.bash ; sudo bash ~/Downloads/Setup-Your-Mac-via-Dialog-$timestamp.bash
 ```
 
-</details>
 
-</details>
-
-<details>
-<summary>
 
 ## SYM-Helper
 
-</summary>
 
-![SYM-Helper](https://raw.githubusercontent.com/setup-your-mac/Setup-Your-Mac/refs/heads/main/images/SYM-Helper-1.2.0-Hero.png)
+![SYM-Helper](assets/sym-helper/SYM-Helper-1.2.0-Hero.png)
 
 [Leslie Helou](https://github.com/BIG-RAT) has outdone himself yet again with SYM-Helper.
 
@@ -97,4 +81,3 @@ SYM-Helper makes it a breeze to customize which fields initially display, so you
 But Leslie didn’t stop there: Many variables — but not all — can be modified or toggled in SYM-Helper.
 
 </p>
-</details>

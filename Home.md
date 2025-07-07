@@ -15,3 +15,23 @@ Apple’s [Automated Device Enrollment](https://support.apple.com/en-gb/HT204142
 # Getting Started
 
 Please use the navigation to the right to get started.
+
+---
+
+## Quick Reference
+
+### Getting Started
+- **[Before You Begin](00.-Before-You-Begin)** - Prerequisites and initial setup requirements
+- **[Jamf Pro Policy Pre-work](01.-Jamf-Pro-Policy-Pre‐work)** - Essential Jamf Pro configuration steps
+- **[SYM-Helper Application](02.-SYM‐Helper.app)** - Visual configuration tool for Setup Your Mac
+- **[Deployment Methods](04.-Deployment-Methods)** - Various approaches for deploying Setup Your Mac
+
+### Technical Documentation
+- **[Configuration Guide](07.-Configuration-Guide)** - Complete setup guide from basic parameters to advanced organizational integration
+- **[Developer Reference](08.-Developer-Reference)** - Functions, troubleshooting, and technical implementation details
+- **[Best Practices](09.-Best-Practices)** - Security, performance, and operational guidelines
+
+### Implementation Guides
+- **[Setup Your Mac Overview](03.-Setup-Your-Mac)** - Comprehensive documentation, script architecture, and technical implementation details
+- **[Policy Validation Methods](06.-Setup-Your-Mac-Validation)** - Local vs Remote validation strategies
+- **[Upgrading SYM](05.-Upgrading-SYM)** - Version upgrade procedures and considerations
